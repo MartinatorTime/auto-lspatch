@@ -1,4 +1,4 @@
-Telegram: 13.4.4 74079
+Telegram: 13.4.6 74219
 ForkGram: 13.4.5.0 740709
 TelegramFOSS: 10.14.3 49279
 Telegram-Speed-Hook: TgSpeedHook-v2.1
